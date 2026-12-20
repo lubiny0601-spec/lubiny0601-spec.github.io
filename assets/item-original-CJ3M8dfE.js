@@ -1,1 +1,0 @@
-import{lt as e}from"./shared-DBFd3cOC.js";import{i as t,n,r}from"./item-wM80KDQW.js";var{clientLoader:i,shouldRevalidate:a}=e();export{i as clientLoader,r as default,n as handle,t as meta,a as shouldRevalidate};
