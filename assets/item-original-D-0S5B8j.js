@@ -1,1 +1,0 @@
-import{gt as e}from"./shared-BwljFaDP.js";import{i as t,n,r}from"./item-_x60rkVm.js";var{clientLoader:i,shouldRevalidate:a}=e();export{i as clientLoader,r as default,n as handle,t as meta,a as shouldRevalidate};

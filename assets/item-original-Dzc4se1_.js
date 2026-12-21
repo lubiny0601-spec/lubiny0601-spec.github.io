@@ -1,1 +1,0 @@
-import{gt as e}from"./shared-C3pE0PTU.js";import{i as t,n,r}from"./item-CtD-hno3.js";var{clientLoader:i,shouldRevalidate:a}=e();export{i as clientLoader,r as default,n as handle,t as meta,a as shouldRevalidate};
